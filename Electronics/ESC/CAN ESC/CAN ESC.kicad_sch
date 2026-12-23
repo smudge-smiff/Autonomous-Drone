@@ -2,9 +2,66 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid d049ce8d-a107-4216-97e6-12b221c401bf)
+	(uuid "d049ce8d-a107-4216-97e6-12b221c401bf")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 78.74 53.34)
+		(size 43.18 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 194 0 194 0.368627451)
+		)
+		(fill
+			(color 255 0 255 0.5019607843)
+		)
+		(uuid "a8f8fc27-f863-467b-a8eb-49c1afa5f2a3")
+		(property "Sheetname" "CAN_Interface"
+			(at 78.74 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN_Interface.kicad_sch"
+			(at 78.74 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN_H" input
+			(at 121.92 62.23 0)
+			(uuid "441b0347-790d-49ec-809e-a1276d8c6191")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "CAN ESC"
+				(path "/d049ce8d-a107-4216-97e6-12b221c401bf"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
